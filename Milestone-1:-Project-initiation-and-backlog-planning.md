@@ -18,6 +18,6 @@ Final train characteristics | Detect operational changes | Depends on the charac
 Request outcome and status | Determine the final outcome | Available
 Reason for the change | Explain why changes occurred | It is not quantitative and there are a lot of abbreviations
 
-<p><em>Table 1. Required data for analysing recurring train path requests and changes.</em></p><p>A number of the columns in the data use abbreviations whose meaning we do not have.</p><p>Only two years of data are available. To identify real correlations, more data is needed.</p><hr><h1>4. Methods</h1><p>The project will be based on data cleaning, data analysis, and feature engineering to find characteristics that can be used to classify recurring requests.</p></body></html><!--EndFragment-->
+<p><em>Table 3. Team roles.</em></p></body></html><!--EndFragment-->
 </body>
 </html>
