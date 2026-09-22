@@ -18,6 +18,18 @@ What recurring requests and changes can be identified in ProRail's annual train 
 
 5. To what extent can recurring requests or changes be predicted for future timetable planning based on historical patterns and identified characteristics?
 
+## Relation between Research Questions and Methods
+
+The research questions are linked to the planned analysis methods as follows:
+
+| Research Question | Main Analysis Method |
+|---|---|
+| **RQ1** | Data exploration and feature engineering |
+| **RQ2** | Recurrence analysis and similarity matching |
+| **RQ3** | Feature analysis |
+| **RQ4** | Categorization and possibly clustering |
+| **RQ5** | Machine learning and prediction |
+
 
 # 3. Data Sources
 
