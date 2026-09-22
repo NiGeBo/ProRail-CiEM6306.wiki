@@ -2,7 +2,24 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>ProRail Project Advanced Data Science</h1><h2>Milestone 1: Project initiation and backlog planning</h2><p><strong>Authors:</strong><br>J.Q. Steenstra (5064740)<br>R.S. Kleijwegt (6305733)<br>G. Leite Savegnago (5454379)<br>N.J.F. Genevée--Boucheret (6808034)</p><p><strong>Date:</strong> September 2026</p><hr><h1>1. Introduction</h1><p>This document presents the project initiation and corresponding backlog for the ProRail train path analysis project. Each year, ProRail receives requests concerning changes to planned train paths. These requests can arise for different reasons and may vary in scope and characteristics. At the same time, similarities are expected to exist between requests submitted in different timetable years.</p><p>ProRail has therefore initiated this project to use data analysis to identify which types of train path changes recur annually and to determine the nature of these recurring changes. By gaining insight into these patterns, ProRail aims to better anticipate future changes in the annual timetable planning process. This can support more efficient planning and help manage expectations regarding future train path requests.</p><h1>2. 
 
-Research Questions</h1><p><strong>Main research question:</strong></p><p>What recurring requests can be identified in ProRail’s annual train path planning process and how can these changes be characterized and categorized and be predicted for future planning processes?</p><ol><li><p> What characteristics/parameters are given in the data and which are impactfull on the planningproces?</p><ol><li><p>What kind of requests/changes are done?</p></li><li><p>Which changes recur in the multiple years samples?</p></li><li><p>How can these recurring changes be characterized and categorized?</p></li><li><p> What can we predict, based on earlier found parameters, for the futere planning proces?</p></li></ol><h1>
+# 2. Research Questions
+
+## Main research question
+
+What recurring requests and changes can be identified in ProRail's annual train path planning process, how can these changes be characterized, and to what extent can they be predicted for future timetable planning?
+
+## Sub-questions
+
+1. What types of requests and changes can be identified in the available data?
+
+2. Which requests and changes recur across multiple timetable years?
+
+3. Which characteristics and parameters distinguish or characterize these recurring changes?
+
+4. How can recurring changes be categorized based on these characteristics?
+
+5. To what extent can recurring requests or changes be predicted for future timetable planning based on historical patterns and identified characteristics?
+
 
 # 3. Data Sources
 
