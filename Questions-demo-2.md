@@ -1,0 +1,1 @@
+1. If we don't know the actual train schedule of the year, we can not check if the request is even possible, if it close to another scheduled train, if there is space, if there is time. 
