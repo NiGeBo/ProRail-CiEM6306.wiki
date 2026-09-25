@@ -1,3 +1,50 @@
+# Sprint 0 Retrospective
+
+**Sprint Number:** 0
+
+## What went well?
+
+- Group communication was effective.
+- The team worked efficiently.
+
+## What did not go well?
+
+- We were missing a clear view of what ProRail actually wants, what TU Delft expects, and what the real project objectives are.
+- The schedule was underestimated and poorly planned. We need clearer deadlines that determine when we move on to the next step.
+- We should have taken more time to understand and explore the data.
+- We worked too sequentially. A more top-down approach would have been more effective, because sometimes one task cannot be fully completed before work on the next task needs to begin.
+
+## What will we improve?
+
+- Improve sprint planning and scheduling accuracy.
+- Improve dataset knowledge and preparation before the first sprint starts.
+- Focus the first sprint more on understanding what is actually in front of us rather than rushing forward.
+- Establish clear project objectives and aims upfront.
+- Implement a deliberate process for tracking what we learn.
+- Shift from a sequential approach to a top-down prioritisation approach, focusing on the most important items first.
+- Create a potentially shippable pipeline/project instead of only producing presentation slides.
+- Use a consistent structure for weekly sprint presentations:
+  - Objectives
+  - Results
+  - What went well
+  - What needs improvement
+  - Agenda
+  - Conclusion
+
+## Action Items
+
+- Acquire and fully document the ProRail dataset.
+- Create a clear deadline schedule. **Owner: Jippo**
+- Clarify ProRail's success criteria, especially what kind of exploratory insights they expect us to discover.
+- Understand the TU Delft project objectives and align them with ProRail's objectives.
+- Develop a standard presentation format and schedule for weekly demos.
+- Document the learning process throughout the project.
+- Build in buffer time for changes or updates to the dataset.
+
+## General Notes
+
+- Establish exact metrics that can be used to validate or question ProRail's current assumptions.
+
 # Sprint 1 Retrospective
 
 ## Sprint Number
