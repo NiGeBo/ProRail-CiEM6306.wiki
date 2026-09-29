@@ -13,10 +13,8 @@ Questions
 
 # other questions
 - What means voorbereiden? And why is that from 2023 oktober for 2025, and not for 2024? (RJ)
-
+- Why for a train with several train planversions is there no difference between planversions? Nicolas
 - You can ask from march right? Why is this one from februari? And if it is still actueel, that it is not relevant? (RJ)
-
 - What is difference between intake and aanvraag? This is after it is taken into the system? (RJ)
-
 - Is there an official way ProRail already tracks "this train path in year X is the continuation of that train path in year X-1"? A persistent ID we might be missing? (Jippo)
 - We believe only NS uses a corridorcode, can the same physical service/line keep its Corridorcode from one year to the next, or does NS periodically redefine/renumber these corridors as part of network changes (e.g. line restructuring)? (Jippo)
