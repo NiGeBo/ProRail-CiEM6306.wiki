@@ -2,8 +2,6 @@ Questions
 
 - Template AI?
 
-- Why for a train with several train planversions is there no difference between planversions? Nicolas
-
 # train numbers
 - Train numbers seem highly unstable across years and across planning phase, is that normal? Nicolas
 - Is there a canonical definition of what counts as "the same" train path changing, versus a train path being discontinued and a new, similar one created?
