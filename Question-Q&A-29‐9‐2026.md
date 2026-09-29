@@ -16,3 +16,4 @@ Questions
 - What is difference between intake and aanvraag? This is after it is taken into the system? (RJ)
 - Is there an official way ProRail already tracks "this train path in year X is the continuation of that train path in year X-1"? A persistent ID we might be missing? (Jippo)
 - We believe only NS uses a corridorcode, can the same physical service/line keep its Corridorcode from one year to the next, or does NS periodically redefine/renumber these corridors as part of network changes (e.g. line restructuring)? (Jippo)
+- Does ProRail have example cases of "typical recurring changes" already documented, to sanity-check our clustering output against?
