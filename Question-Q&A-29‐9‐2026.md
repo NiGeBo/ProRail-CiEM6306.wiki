@@ -2,9 +2,9 @@ Questions
 
 - Template AI?
 
-- Why for a train with several train versions is there no difference between versions?
+- Why for a train with several train versions is there no difference between versions? Nicolas
 
--Train numbers seem highly unstable across years and across planning phase, is that normal
+- Train numbers seem highly unstable across years and across planning phase, is that normal? Nicolas
 
 - What means voorbereiden? And why is that from 2023 oktober for 2025, and not for 2024? (RJ)
 
