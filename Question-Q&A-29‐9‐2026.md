@@ -11,3 +11,5 @@ Questions
 - What is difference between intake and aanvraag? This is after it is taken into the system? (RJ)
 
 - How do we recognise different trains from same trainnumber if there is no information given about kalenderdag. (RJ)
+
+- Why are some of the Kalenderdag_Geldigheid empty, while some are not
